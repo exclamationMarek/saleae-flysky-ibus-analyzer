@@ -1,0 +1,13 @@
+{
+  "name": "Flysky i.bus",
+  "apiVersion": "1.0.0",
+  "author": "Marek Baczynski",
+  "version": "1.0.1",
+  "description": "Decodes i.bus from FlySky RC receivers",
+  "extensions": {
+    "Flysky i.bus": {
+      "type": "HighLevelAnalyzer",
+      "entryPoint": "ibus.IBus"
+    }
+  }
+}
